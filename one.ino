@@ -5,13 +5,11 @@
 WiFiClient   espClient;                     //คำสั่งจาก library
 PubSubClient client(espClient);             //สร้างออปเจ็ค สำหรับเชื่อมต่อ mqtt
 //=================================================================================================
-const char* ssid = "wifi name";                   //wifi name
-const char* password = "wifi password";           //wifi password
+const char* ssid = "CEnextgen#3";                   //wifi name
+const char* password = "CEnextgen#3";           //wifi password
 //=================================================================================================
-const char* mqtt_broker = "IP mqtt server";       //IP mqtt server
-const char* mqtt_username = "mqtt username";      //mqtt username
-const char* mqtt_password = "mqtt password";      //mqtt password
-const int   mqtt_port = port mqtt server;         //port mqtt server
+const char* mqtt_broker = "broker.emqx.io";       //IP mqtt server
+const int   mqtt_port = 1883;         //port mqtt server
 //=================================================================================================
 
 void setup_wifi() {   //ฟังก์ชั่นเชื่อมต่อwifi
